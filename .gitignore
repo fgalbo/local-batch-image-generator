@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+release/
+release_assets/
+output/
+__pycache__/
+*.pyc
+.env

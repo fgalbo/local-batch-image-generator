@@ -1,0 +1,3 @@
+# Put one prompt per line.
+# Save this file, then click Reload Current File in the app.
+# If you want your structured JSON list instead, use Upload File and choose immune_roguelike_asset_prompts.json.

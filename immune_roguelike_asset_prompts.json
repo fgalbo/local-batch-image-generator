@@ -1,0 +1,209 @@
+[
+  {
+    "prompt": "neutrophil immune cell hero, compact fast white blood cell, multilobed nucleus visible through translucent membrane, clustered orange granules, sharp pseudopod claws, aggressive stance, pearly white and cyan palette, top-down roguelike asset, semi cel shaded, glossy membrane, high contrast, isolated, transparent background",
+    "asset_id": "hero_neutrophil_gameplay",
+    "category": "hero",
+    "filename_prefix": "hero-neutrophil",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "high"
+  },
+  {
+    "prompt": "macrophage immune cell hero, large amoeboid body, thick layered membrane armor, engulfed debris inside glowing vesicles, broad pseudopod arms, heavy stable silhouette, warm gold and green highlights, top-down roguelike asset, semi cel shaded, glossy membrane, isolated, transparent background",
+    "asset_id": "hero_macrophage_gameplay",
+    "category": "hero",
+    "filename_prefix": "hero-macrophage",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "high"
+  },
+  {
+    "prompt": "natural killer cell hero, sleek cytotoxic immune cell, cobalt and violet membrane armor, sharp perforin spike motifs, streamlined assassin silhouette, glowing execution marks, high mobility stance, top-down roguelike asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "hero_nk_cell_gameplay",
+    "category": "hero",
+    "filename_prefix": "hero-nk-cell",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "high"
+  },
+  {
+    "prompt": "uropathogenic escherichia coli enemy, small rod-shaped bacterium, toxic green membrane, adhesive fimbrial spikes, fast swarming silhouette, simple readable shape, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_upec",
+    "category": "enemy",
+    "filename_prefix": "enemy-upec",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "proteus mirabilis enemy, elongated rod bacterium, crystalline urease aura, jagged mineral growths, yellow-white crystal palette, chaotic movement silhouette, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_proteus_mirabilis",
+    "category": "enemy",
+    "filename_prefix": "enemy-proteus",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "klebsiella pneumoniae enemy, bulky encapsulated bacterium, thick gelatinous capsule shell, slow heavy round silhouette, sickly green and yellow core, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_klebsiella",
+    "category": "enemy",
+    "filename_prefix": "enemy-klebsiella",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "pseudomonas aeruginosa enemy, sleek rod bacterium surrounded by cyan mucus trail, biofilm builder, glowing toxic patterns, sinister silhouette, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_pseudomonas",
+    "category": "enemy",
+    "filename_prefix": "enemy-pseudomonas",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "streptococcus pneumoniae enemy, encapsulated diplococcus, thick translucent capsule, amber-red core, slow tank silhouette, durable pathogen, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_strep_pneumoniae",
+    "category": "enemy",
+    "filename_prefix": "enemy-strep-pneumoniae",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "staphylococcus aureus enemy, clustered coccus formation, molten amber and red coloration, toxin aura, compact aggressive silhouette, top-down roguelike enemy asset, semi cel shaded, isolated, transparent background",
+    "asset_id": "enemy_staph_aureus",
+    "category": "enemy",
+    "filename_prefix": "enemy-staph-aureus",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "infection nest spawner, pulsing bacterial colony fused into tissue, vent-like spawn pores, organic mound shape, toxic green glow, top-down roguelike prop, semi cel shaded, isolated, transparent background",
+    "asset_id": "prop_infection_nest",
+    "category": "prop",
+    "filename_prefix": "prop-infection-nest",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "biofilm anchor structure, hardened bacterial matrix tower, glossy cyan slime coating, embedded microbes, shield generator feel, top-down roguelike prop, semi cel shaded, isolated, transparent background",
+    "asset_id": "prop_biofilm_anchor",
+    "category": "prop",
+    "filename_prefix": "prop-biofilm-anchor",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "toxin pool hazard, dark necrotic fluid puddle with glowing edges, oily surface, dangerous biological patch, readable top-down hazard, semi cel shaded, isolated, transparent background",
+    "asset_id": "hazard_toxin_pool",
+    "category": "hazard",
+    "filename_prefix": "hazard-toxin-pool",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "crystal field hazard, jagged white-yellow mineral spikes growing from tissue, sharp crystalline cluster, alkaline pathology look, readable top-down hazard, semi cel shaded, isolated, transparent background",
+    "asset_id": "hazard_crystal_field",
+    "category": "hazard",
+    "filename_prefix": "hazard-crystal-field",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "vaccine vial pickup, sleek biotech glass vial filled with glowing antigen liquid, sterile futuristic design, cyan and gold highlights, small readable item, top-down roguelike pickup, isolated, transparent background",
+    "asset_id": "pickup_vaccine",
+    "category": "pickup",
+    "filename_prefix": "pickup-vaccine",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "IgG injection pickup, syringe filled with luminous white-gold antibody serum, clean medical design, high clarity silhouette, top-down roguelike pickup, isolated, transparent background",
+    "asset_id": "pickup_igg_injection",
+    "category": "pickup",
+    "filename_prefix": "pickup-igg",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "complement infusion pickup, medical canister with glowing cyan energy core, biotech container, clean futuristic shape, top-down roguelike pickup, isolated, transparent background",
+    "asset_id": "pickup_complement",
+    "category": "pickup",
+    "filename_prefix": "pickup-complement",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "antigen fragment pickup, glowing protein shard floating in energy field, bright cyan-white glow, valuable resource look, small readable object, top-down roguelike pickup, isolated, transparent background",
+    "asset_id": "pickup_antigen_fragment",
+    "category": "pickup",
+    "filename_prefix": "pickup-antigen",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "alveoli tissue floor texture, bubble-like membrane pattern, soft coral and pink tones, delicate gas exchange tissue, stylized anatomical environment, seamless top-down texture, no characters",
+    "asset_id": "tile_alveoli_floor",
+    "category": "environment",
+    "filename_prefix": "tile-alveoli",
+    "background": "opaque",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "bladder tissue floor texture, rounded urothelial plates, moist pink coral palette, organic soft shapes, stylized anatomical environment, seamless top-down texture, no characters",
+    "asset_id": "tile_bladder_floor",
+    "category": "environment",
+    "filename_prefix": "tile-bladder",
+    "background": "opaque",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "blood vessel interior floor texture, flowing plasma-like pattern, deep red tones with subtle teal highlights, smooth organic surface, directional top-down flow, seamless texture",
+    "asset_id": "tile_blood_vessel_floor",
+    "category": "environment",
+    "filename_prefix": "tile-blood-vessel",
+    "background": "opaque",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "phagobite ability icon, pseudopod engulfing a glowing bacterium, bold silhouette, high contrast, clean UI icon, transparent background",
+    "asset_id": "icon_phagobite",
+    "category": "ui_icon",
+    "filename_prefix": "icon-phagobite",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "respiratory burst ability icon, cone of blue-white chemical flame, explosive immune reaction, bold silhouette, clean UI icon, transparent background",
+    "asset_id": "icon_respiratory_burst",
+    "category": "ui_icon",
+    "filename_prefix": "icon-respiratory-burst",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  },
+  {
+    "prompt": "perforin volley ability icon, sharp projectiles hitting infected cell, surgical precision, bold silhouette, clean UI icon, transparent background",
+    "asset_id": "icon_perforin_volley",
+    "category": "ui_icon",
+    "filename_prefix": "icon-perforin",
+    "background": "transparent",
+    "size": "1024x1024",
+    "quality": "medium"
+  }
+]

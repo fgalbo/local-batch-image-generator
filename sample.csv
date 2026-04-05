@@ -1,0 +1,4 @@
+prompt,asset_id,category,filename_prefix,background,size,quality
+"red slime enemy sprite, front-facing, clean silhouette, game asset",slime_red_01,enemies,,transparent,1024x1024,high
+"wooden crate prop, hand-painted style, isolated on plain background",crate_01,props,,opaque,1024x1024,medium
+"magic potion bottle, glowing blue liquid, inventory icon style",potion_blue_01,items,potion-blue,transparent,1024x1024,high

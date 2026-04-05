@@ -1,0 +1,306 @@
+Build a clean, modern landing page website for a desktop app called "Local Batch Image Generator".
+
+This should feel like a real product site for an indie desktop tool, not a fake startup landing page.
+
+Core product truth
+- This is a local Windows desktop app.
+- It batch-generates images using the OpenAI Images API.
+- It is not a SaaS.
+- It is not a hosted image generation platform.
+- It does not store user API keys on our servers.
+- It does not require login, accounts, collaboration, telemetry, analytics, or a backend dashboard.
+- Users run it locally on their own machine and use their own OPENAI_API_KEY.
+
+Primary goal
+- Create a polished marketing/download page that makes the value obvious in under 10 seconds.
+- Make it easy for a visitor to understand:
+  - what the app is
+  - who it is for
+  - why it is useful
+  - how to install it
+  - why it is privacy-respecting
+  - what makes it different from generic hosted prompt tools
+
+Audience
+- solo game developers
+- indie devs
+- technical artists
+- small teams prototyping asset packs
+- hobbyists who want a local utility for batch asset generation
+
+Tone
+- clear
+- practical
+- local-first
+- credible
+- privacy-respecting
+- technical without being dry
+- useful, not hypey
+- no exaggerated claims
+
+Design direction
+- intentional and modern
+- desktop-tool aesthetic
+- refined but not corporate
+- clean typography
+- strong visual hierarchy
+- believable product framing
+- avoid generic SaaS gradients, vague AI buzzwords, and fake startup polish
+- make the Download CTA obvious
+
+Visual direction suggestions
+- Use a strong neutral or dark-ink base with restrained accent colors
+- Think "creative developer tool" rather than "AI company homepage"
+- Use panels, terminal-like snippets, file lists, prompt cards, and output previews as visual motifs
+- Include room for screenshots of:
+  - prompt list view
+  - progress/log panel
+  - output folders/manifests
+- The design should look good even before screenshots are added
+
+Site goals
+- Sell the utility and practicality of the app
+- Reduce confusion about API key ownership
+- Build trust by clearly stating it is local-first
+- Encourage download
+- Explain setup without making it feel intimidating
+
+Key differentiators to communicate
+- Local GUI instead of browser-only workflow
+- Batch generation from txt/csv/json prompt lists
+- User chooses output folder on disk
+- Structured outputs with manifest.json and logs
+- Retry failed prompts
+- Transparent-background support
+- Uses the user's own OpenAI API key
+- No accounts or platform lock-in
+
+Site structure
+
+1. Hero
+- Product name
+- one-line positioning statement
+- supporting paragraph
+- primary CTA: Download for Windows
+- secondary CTA: See Setup
+- small trust row:
+  - Local desktop app
+  - Uses your own OpenAI API key
+  - No accounts or telemetry
+
+Suggested hero copy
+- Eyebrow: Local-First Asset Tool
+- Title: Local Batch Image Generator
+- Subtitle: Generate whole folders of reusable game assets from prompt lists with a simple Windows desktop app.
+- Supporting copy: Paste prompts or upload txt, csv, or json. Choose an output folder, run the batch, and save images, manifests, and logs locally using your own OpenAI API key.
+
+2. Problem / Why This Exists
+- Explain the common pain:
+  - generating assets one by one is slow
+  - prompt experiments become messy
+  - outputs are hard to organize
+  - browser workflows are clumsy for production batches
+- Show this app as the practical fix
+
+Suggested copy angle
+- "This tool exists for the part after experimentation: when you already know what you want to generate and need to produce a lot of usable assets quickly."
+
+3. What It Does
+- paste prompts
+- upload txt/csv/json prompt files
+- preview parsed prompt rows before generation
+- choose model, size, quality, format, prompt prefix/suffix
+- choose output folder
+- run batch
+- track progress and failures
+- write manifest and log files
+
+4. Feature Grid
+Use 6 to 8 feature cards max.
+
+Suggested feature cards
+- Prompt Lists From Text, CSV, or JSON
+- Local Output Folder Control
+- Live Progress and Logging
+- Retry Failed Items
+- Safe Filenames and Folder Organization
+- Transparent Background Support
+- Manifest and CSV Logs
+- No Accounts, No Telemetry
+
+5. How It Works
+Use a clean 3-step or 4-step section.
+
+Suggested steps
+- Step 1: Load prompts
+  Paste prompts or upload a structured file.
+- Step 2: Pick settings and output folder
+  Choose image options and where files will be saved.
+- Step 3: Run the batch
+  Watch progress live and keep going even if one item fails.
+- Step 4: Use the output
+  Get local images, manifest.json, and logs ready for production use.
+
+6. Supported Prompt Inputs
+Explain each clearly:
+- TXT
+  one prompt per line
+- CSV
+  supports prompt, asset_id, category, filename_prefix, background, size, quality
+- JSON
+  supports structured arrays of prompt objects
+
+Show a small code/example block for each if helpful.
+
+7. Output Behavior
+Explain what gets written:
+- generated images
+- category folders when provided
+- manifest.json
+- generation_log.csv
+
+Suggested output examples
+- assets/enemies/slime_red_01.png
+- assets/props/crate_01.png
+- manifest.json
+- generation_log.csv
+
+8. Privacy / Local-First
+This section matters. Make it explicit and trustworthy.
+
+Points to communicate
+- the app runs locally on the user's machine
+- there is no hosted backend for the app
+- the app does not store the user's API key in a web dashboard
+- the app does not require login or an account system
+- the app does not include telemetry or analytics
+
+Important wording
+- Be accurate: prompts still go to OpenAI when the user generates images, because the app uses the OpenAI API
+- Do not imply "offline generation"
+- Do say "local desktop workflow"
+
+9. Setup Section
+Make setup feel straightforward.
+
+Setup flow to describe
+- Download the Windows package
+- Run FIRST_TIME_SETUP.bat
+- If needed, open the OpenAI API key and billing pages
+- Paste a personal OpenAI API key
+- Launch the app
+- Choose prompts and output folder
+
+Important note
+- This uses the OpenAI API Platform key, not a built-in credit system from us
+
+10. Perfect For
+Suggested use cases
+- enemy sprite batches
+- props and pickups
+- icons and UI abilities
+- environment textures
+- concept asset batches
+- style-consistent iteration across prompt lists
+
+11. FAQ
+Include at least these questions
+- Does this include an API key?
+- Is this a SaaS?
+- Does this upload my prompts to your server?
+- Do I still pay OpenAI API usage costs?
+- Can I use txt, csv, and json files?
+- Where do outputs go?
+- What if I get a billing or quota error?
+- Is this Mac compatible?
+
+Suggested FAQ answers
+- No, users supply their own OpenAI API key.
+- No, this is a local Windows desktop app.
+- No app server is involved, but image requests are sent directly to OpenAI through the user's own API key.
+- Yes, OpenAI API usage is billed to the user's own OpenAI account.
+- Outputs are written to the chosen local folder, including images, manifest.json, and generation_log.csv.
+
+12. Download / CTA Footer
+- strong closing CTA
+- repeat platform support
+- remind users they need their own API key
+
+Suggested CTA copy
+- Title: Ready to Batch Your Asset Generation?
+- Copy: Download the Windows app, add your own OpenAI API key, and start generating organized asset batches locally.
+- Buttons:
+  - Download for Windows
+  - Read Setup Steps
+
+Content requirements
+- Be specific and honest
+- Avoid fake numbers, fake testimonials, fake awards, or fake "trusted by" logos
+- Avoid pricing tables
+- Avoid newsletter popups
+- Avoid account sign-up forms
+- Avoid vague "AI magic" phrasing
+- Do not imply that API credits are included
+- Do not imply there is a cloud workspace
+- Do not imply the app works without an OpenAI API key
+
+Useful UI/content blocks to include
+- screenshot placeholder panel
+- example prompt file block
+- example output tree block
+- example manifest snippet block
+- "Why local matters" comparison panel
+
+Comparison callout
+Create a simple visual callout comparing:
+- Local Batch Image Generator
+- Hosted browser generator
+
+Suggested comparison points
+- local desktop workflow vs browser-only workflow
+- user-owned API key vs platform-controlled billing
+- direct output folders vs download-one-by-one
+- manifest/log files vs minimal traceability
+- no accounts vs account-based product
+
+SEO / metadata
+- Prepare a believable title tag and meta description
+- Suggested title tag:
+  Local Batch Image Generator | Local Windows Tool for Batch Asset Creation
+- Suggested meta description:
+  Generate folders of reusable game assets from txt, csv, or json prompt lists with a local Windows desktop app using your own OpenAI API key.
+
+Technical expectations
+- static site is fine
+- production-ready frontend code
+- easy-to-edit content
+- accessible buttons and color contrast
+- responsive layout
+- clean file structure
+- easy to plug in screenshots and download links later
+
+Suggested page sections in order
+- Hero
+- Why It Exists
+- What It Does
+- Feature Grid
+- How It Works
+- Input Formats
+- Output Examples
+- Privacy / Local-First
+- Setup
+- Use Cases
+- FAQ
+- Final CTA
+
+Optional content snippets you can reuse
+- "Built for practical batch work, not just one-off prompt experiments."
+- "A local desktop workflow for turning prompt lists into organized asset folders."
+- "Bring your own OpenAI API key. Keep the workflow simple."
+- "No accounts, no telemetry, no hosted dashboard."
+
+Output
+- production-ready website code
+- polished content
+- clear sections with real copy, not placeholders everywhere
+- easy-to-edit content structure
